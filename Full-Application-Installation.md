@@ -18,7 +18,7 @@ This project runs on some specific software versions. Below a list of all:
 - *Composer* - at least version 2.1.8
 - **MariaDB* - 10.4.21 or above
 
-**Make sure to initialize a MariaDB with an empty DataBase with your preferred name. We will need this later. If you don't know how to do this, consider familiarizing with [MariaDB](https://mariadb.com/kb/en/getting-installing-and-upgrading-mariadb/) first, or take a look at [Xampp](https://www.apachefriends.org/download.html).*
+**Make sure to initialize a MariaDB/MySQL server with an empty DataBase using your preferred name. We will need this later. If you don't know how to do this, consider familiarizing with [MariaDB](https://mariadb.com/kb/en/getting-installing-and-upgrading-mariadb/) or MySQL first, or take a look at [Xampp](https://www.apachefriends.org/download.html).*
 ## Installation methods
 
 > **Notes:**
