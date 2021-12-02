@@ -23,12 +23,12 @@ This project runs on some specific software versions. Below a list of all:
 
 > **Notes:**
 >
-> - At this moment, there is is one way of installing this application, and that is by running it as a laravel webserver, installing it manually.
+> - At this moment, there is is one way of installing this application, and that is by running it as a Laravel webserver, installing it manually.
+
 
 | Installation method                                  | Description                                                                             |
 |------------------------------------------------------|-----------------------------------------------------------------------------------------|
-| [Manual](#manual-installation)                       |Follow a number of steps required to install the laravel application as a webservice.    |                                      | [Scripted](#scripted-installation)                   |An auto script (COMING SOON).                                                            |
-
+| [Manual](#manual-installation)                       |Follow a number of steps required to install the Laravel application as a webservice.    |                                      | [Scripted](#scripted-installation)                   |An auto script (COMING SOON).                                                            |
 
 
 ## Manual Installation
@@ -111,7 +111,7 @@ php artisan migrate:fresh --seed
 ```
 
 
-### Scripted Installation
+## Scripted Installation
 
 [COMING SOON]
 
