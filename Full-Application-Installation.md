@@ -24,7 +24,7 @@ This project runs on some specific software versions. The following software pac
 
 > **Notes:**
 >
-> - At this moment, there is is only one way of installing this application. That is by installing it manually and running it as a Laravel webserver.
+> - At this moment, there is only one way of installing this application. That is by installing it manually and running it as a Laravel webserver.
 
 
 | Installation method                                  | Description                                                                           |
