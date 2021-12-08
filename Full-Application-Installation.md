@@ -1,8 +1,9 @@
-# Laravel Bugreporter Installation Guide
+# ![](https://github.com/S2-DB02/s2-laravel/blob/master/public/img/icon64.ico) Laravel Bugreporter Installation Guide 
 
 * [Prerequisites](#prerequisites)
 * [Installation methods](#installation-methods)
     * [Manual Installation](#automatic-installation)
+         * [Default Admin Credentials](#default-admin-credentials)
          * [Using Seeders](#using-seeders)
     * [Scripted Installation](#scripted-installation)
 * [Upcoming Installation Methods](#upcoming-installation-methods)
@@ -40,7 +41,6 @@ Manual installation instructions are currently only available for a Laravel Webs
     2. Edit the environment file(s)
     3. Host the project on your device
     4. Use fake data with seeders (optional)
-
 ```
 
 1 . Clone this project (preferably the master branch for the most stable experience)
@@ -94,17 +94,23 @@ or
 composer update
 ```
 
-5 . When everything is installed/updated successfully, we want to initialize the database with empty rows:
+5 . When everything is installed/updated successfully, we want to initialize the database with a standard admin user:
 ```bash
-php artisan migrate
+php artisan db:seed --class=AdminSeeder
 ```
-> *`migrate:fresh` wipes any previous data in the database.*
+> *`php artisan migrate:fresh` wipes any previous data in the database.*
 
 6 . Finally, we can start our webserver. 
 ```bash
 php artisan serve --host=127.0.0.1
 ```
 >*the `--host` is optional, but is nice to use for pointing your webserver outside, instead of only using localhost.*
+
+### Default Admin credentials
+- Email: admin@server.com
+- Password: password
+
+<br />
 
 ### Using Seeders
 > **Notes:**
